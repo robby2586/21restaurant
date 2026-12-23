@@ -13,7 +13,7 @@ Sito statico in tre lingue (IT, FR, EN), pensato per GitHub Pages.
 | Eventi | `/eventi/` | `/fr/eventi/` | `/en/eventi/` |
 | Contatti | `/contatti/` | `/fr/contatti/` | `/en/contatti/` |
 
-Gli indirizzi sono gli stessi del sito Wix, quindi i QR code già stampati (es. `/prenotazioni`) continuano a funzionare. Il vecchio blog non esiste più: quei link mostrano la pagina `404.html` con i pulsanti per tornare al sito.
+Gli indirizzi sono gli stessi del sito Wix, quindi i QR code già stampati (es. `/prenotazioni`) continuano a funzionare. Le pagine Wix che non esistono più (articoli, prodotti, vecchi reindirizzamenti, allergeni) sono ricreate da `strumenti/vecchi_indirizzi.py`: va rilanciato dopo ogni rigenerazione del sito. I PDF di `strumenti/pdf_wix.csv` vanno copiati in `_files/ugd/` prima di spostare il dominio.
 
 ## Cose da completare
 
